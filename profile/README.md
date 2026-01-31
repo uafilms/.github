@@ -1,9 +1,9 @@
 ## UAFilms
-An aggregator of movies and TV series that combines content from multiple sources (providers) and provides a convenient interface for searching and viewing.
+Агрегатор фільмів і серіалів, який об’єднує контент із кількох джерел (провайдерів) та надає зручний інтерфейс для пошуку й перегляду.
 
 ---
 
-### thx for help:
-* [Lampac](https://github.com/immisterio/Lampac) - gave the idea to create this project, also stole parser codes
-* [material-web](https://github.com/material-components/material-web) - cool frontend design
-* [CinePro](https://github.com/cinepro-org) - keeps English providers up to date
+### Подяка за допомогу:
+* [Lampac](https://github.com/lampac-talks/lampac) — надихнув на створення цього проєкту, а також коди парсерів
+* [material-web](https://github.com/material-components/material-web) — класний дизайн фронтенду
+* [CinePro](https://github.com/cinepro-org) — підтримує англомовних провайдерів в актуальному стані
